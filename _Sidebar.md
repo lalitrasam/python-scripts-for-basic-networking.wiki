@@ -1,7 +1,11 @@
 from netmiko import *
+
 import telnetlib
+
 import os
+
 import getpass
+
 import sys
 
 file=input("enter file name:")
